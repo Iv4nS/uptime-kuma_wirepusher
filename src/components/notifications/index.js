@@ -105,6 +105,7 @@ import AmootSMS from "./AmootSMS.vue";
 import SMSPlanet from "./SMSPlanet.vue";
 import SMSIR from "./SMSIR.vue";
 import Webpush from "./Webpush.vue";
+import WirePusher from "./WirePusher.vue";
 import HaloPSA from "./HaloPSA.vue";
 import Resend from "./Resend.vue";
 import Max from "./Max.vue";
@@ -225,6 +226,7 @@ const NotificationFormList = {
     YZJ: YZJ,
     SMSPlanet: SMSPlanet,
     Webpush: Webpush,
+    WirePusher: WirePusher,
     HaloPSA: HaloPSA,
     max: Max,
     VK: VK,

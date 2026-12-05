@@ -269,6 +269,7 @@ export default {
                 signalgrid: "Signalgrid",
                 trigv: "Trigv",
                 Webpush: "Webpush",
+                WirePusher: "WirePusher",
             };
 
             // SMS Services - SMS and voice call providers

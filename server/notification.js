@@ -109,6 +109,7 @@ const SMSIR = require("./notification-providers/smsir");
 const { commandExists } = require("./util");
 const Whatsapp360messenger = require("./notification-providers/360messenger");
 const Webpush = require("./notification-providers/Webpush");
+const WirePusher = require("./notification-providers/wirepusher");
 const HaloPSA = require("./notification-providers/HaloPSA");
 const Max = require("./notification-providers/max");
 const VK = require("./notification-providers/vk");
@@ -238,6 +239,7 @@ class Notification {
             new TurboSMTP(),
             new Whatsapp360messenger(),
             new Webpush(),
+            new WirePusher(),
             new HaloPSA(),
             new Max(),
             new VK(),

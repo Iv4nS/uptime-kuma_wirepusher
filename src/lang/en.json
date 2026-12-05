@@ -1667,5 +1667,13 @@
     "kwtsmsSenderIdDescription": "A Sender ID registered in your kwtSMS account. KWT-SMS is a shared test sender; use your own Sender ID in production.",
     "kwtsmsRecipientDescription": "One or more numbers in international format, separated by a comma (for example 965XXXXXXXX). Spaces and a leading + or 00 are removed.",
     "kwtsmsTestMode": "Test mode",
-    "kwtsmsTestModeDescription": "kwtSMS accepts the message but does not deliver it. Use it to check the setup, then turn it off."
+    "kwtsmsTestModeDescription": "kwtSMS accepts the message but does not deliver it. Use it to check the setup, then turn it off.",
+    "WirePusher ID": "WirePusher ID",
+    "wirepusherIDDescription": "Shown on the Home screen of the WirePusher app. Up to 5 IDs, separated by commas.",
+    "WirePusher Type": "WirePusher Type",
+    "wirepusherTypeDescription": "Optional. A notification type set up in the app, with its own sound and vibration.",
+    "wirepusherEmergency": "Send DOWN alerts as emergencies",
+    "wirepusherEmergencyDescription": "The alarm keeps sounding, even on silent, until it is acknowledged in the app. Needs a WirePusher subscription; without one the alert arrives as a normal notification.",
+    "WirePusher Encryption Password": "WirePusher Encryption Password",
+    "wirepusherPasswordDescription": "Optional. Encrypts the title and message end to end. Set the same password on the type in the app."
 }
